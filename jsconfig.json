@@ -1,10 +1,11 @@
 {
-    "compilerOptions": {
-        "target": "ES2022",
-        "module": "NodeNext",
-        "moduleResolution": "NodeNext",
-        "checkJs": true,
-        "noEmit": true
-    },
-    "exclude": ["node_modules"]
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "checkJs": true,
+    "noImplicitAny": false,
+    "noEmit": true
+  },
+  "exclude": ["node_modules"]
 }
